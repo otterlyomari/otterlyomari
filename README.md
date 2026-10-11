@@ -24,6 +24,7 @@ I enjoy creating accessible, fast, and user-friendly web experiences while conti
 
 * [OtterlyOmari Website](https://github.com/otterlyomari/otterlyomari.github/io)
 * [Portfolio Projects](https://github.com/otterlyomari?tab=repositories)
+* [My Gists](https://gist.github.com/otterlyomari/)
 
 ## Connect With Me
 
