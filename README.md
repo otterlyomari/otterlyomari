@@ -15,10 +15,8 @@ I enjoy creating accessible, fast, and user-friendly web experiences while conti
 
 ## Current Projects
 
-* 🌐 Personal website and portfolio
-* 📚 Digital library and writing archive
-* 🎵 Symphony of Tidemere music projects
-* 🎮 Indie game development experiments
+* [OtterlyOmari Website](https://github.com/otterlyomari/otterlyomari.github.io)
+* [Unnamed Steam Proton Config Automation Tool](https://github.com/otterlyomari/steam-auto-proton-manager)
 
 ## Featured Repositories
 
